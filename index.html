@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Decodificador de Mensagem Alienígena</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="container">
+      <h1>🚀 Decodificador de Mensagem Alienígena 👽</h1>
+      <p class="description">
+        Decodifique mensagens misteriosas do espaço exterior! Os números representam caracteres ASCII invertidos e
+        agrupados em pares.
+      </p>
+
+      <div class="input-section">
+        <label for="alienMessage">Mensagem Codificada:</label>
+        <input type="text" id="alienMessage" placeholder="Ex: 108097, 72111" />
+      </div>
+
+      <div class="button-section">
+        <a href="#" id="calculateBtn" class="neon-button">
+          <span></span>
+          <span></span>
+          <span></span>
+          <span></span>
+          DECIFRAR
+        </a>
+
+        <a href="#" id="returnBtn" class="neon-button return-btn">
+          <span></span>
+          <span></span>
+          <span></span>
+          <span></span>
+          RETORNAR
+        </a>
+      </div>
+      <br />
+      <br />
+
+      <div class="result-section" id="resultSection">
+        <h3>📡 Resultado da Decodificação:</h3>
+        <div class="calculation" id="calculationSteps"></div>
+        <div class="final-result">
+          <strong>Mensagem Decodificada: </strong>
+          <span id="decodedMessage"></span>
+        </div>
+      </div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
